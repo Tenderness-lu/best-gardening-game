@@ -1,7 +1,12 @@
 # Sunpetal Garden
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/Tenderness-lu/best-gardening-game/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/Tenderness-lu/best-gardening-game/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 An original gardening game built for the make.fun **best-gardening-game** bounty
-(`best-gardening-game-20261201-2200`).
+(`best-gardening-game-20261201-2200`). See the bounty at
+[make.fun](https://make.fun/bounty/best-gardening-game-20261201-2200).
 
 Plant, water and harvest six crops through four seasons. Sell your harvest to
 buy more seeds, shoo snails, clear weeds, and reach **300 coins before Winter
